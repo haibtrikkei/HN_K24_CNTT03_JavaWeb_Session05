@@ -1,0 +1,26 @@
+
+Ứng dụng Spring Web MVC sử dụng với Thymeleaf.
+1. Tạo project: Java EE + Tomcat + Gradle
+2. Thêm thư viện:
+	- Spring Web MVC
+	- ThymeLeaf 6
+3. Cấu hình
+	- Web init
+	- Web Config:
+		+ SpringResourceTemplateResolver
+		+ SpringTemplateEngine
+		+ ThymleafViewResolver
+
+		Các tiền tố không gian tên hay sử dụng:
+		th:text="..." -> Hiển thị giá trị ra view
+		th:object = "" -> Tên của class map với form để
+		đổ dữ liệu vào.
+		th:each: Tạo 1 vòng lặp như for-each
+		th:if  : Kiểm tra 1 biểu thức là đúng hay sai
+		th:field : Map tên thuộc tính của lớp với thẻ nhập
+		dữ liệu tương ứng trong for.
+		th:href : Tạo ánh xạ tới phương thức trong controller
+		...
+
+4. Ghép giao diện Thymeleaf
+	
